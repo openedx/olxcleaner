@@ -1,6 +1,5 @@
-.PHONY: clean clean_tox compile_translations coverage diff_cover docs \
-        dummy_translations extract_translations fake_translations help \
-        quality requirements selfcheck test test-all upgrade validate
+.PHONY: clean clean_tox coverage diff_cover docs help quality requirements \
+        selfcheck test test-all upgrade validate
 
 .DEFAULT_GOAL := help
 
